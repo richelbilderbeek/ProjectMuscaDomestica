@@ -2,7 +2,7 @@
 site_name = "ProjectMuscaDomestica"
 site_url = "https://richelbilderbeek.github.io/ProjectMuscaDomestica/"
 repo_url = "https://github.com/richelbilderbeek/ProjectMuscaDomestica"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
