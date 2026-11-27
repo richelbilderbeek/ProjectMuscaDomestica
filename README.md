@@ -1,5 +1,7 @@
 # ProjectMuscaDomestica
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/ProjectMuscaDomestica/).
+
 ProjectMuscaDomestica is a simulation that investigates the relationship between sexual determining systems for different dispersal scenarios.
 
 ProjectMuscaDomestica has been developed in a course from the group of [Theoretical Biology](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/theoreticalbiology/index).
