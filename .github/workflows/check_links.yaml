@@ -1,10 +1,10 @@
-# Check links on the 13th day of the month.
-# 13th as the first letter of the project name (Musca Domestica) is the 13th letter in the alphabet.
+# Check links on the 16th day of the month.
+# 16th as the first letter of the project name (ProjectMuscaDomestica) is the 16th letter in the alphabet.
 on:
   push:
   pull_request:
   schedule:
-  - cron: "0 0 13 * *"
+  - cron: "0 0 16 * *"
   workflow_dispatch:
 
 name: check_links
