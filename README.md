@@ -7,18 +7,13 @@ ProjectMuscaDomestica is a simulation that investigates the relationship between
 sexual determining systems for different dispersal scenarios.
 
 ProjectMuscaDomestica has been developed in a course from the group of
-[Theoretical
-Biology](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/theoreticalbiology/index).
+Theoretical Biology.
 
 ProjectMuscaDomestica has been developed by (sorted alphabetically on first
 name):
 
-* [Ido
-  Pen](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/theoreticalbiology/peoplePages/idoPage?lang=en):
-  expert knowledge
-* [Magdalena
-  Kozielska](http://www.rug.nl/farmacie/onderzoek/basiseenheden/farmacokinetiekendrugdelivery/medewerkers/magdalena_kozielska?lang=en):
-  research
+* Ido Pen: expert knowledge
+* Magdalena Kozielska: research
 * Marlies Westerhof: programming, testing
 * [Richel Bilderbeek](http://www.richelbilderbeek.nl): programming, testing
 
