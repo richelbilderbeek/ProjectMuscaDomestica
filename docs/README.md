@@ -10,5 +10,4 @@ tools](https://richelbilderbeek.github.io/tools/).
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/ProjectMuscaDomestica)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
